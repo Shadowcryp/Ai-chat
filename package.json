@@ -1,0 +1,1 @@
+{"description":"Mix AI - study, game maker, anime story, coding and story room","engines":{"node":">=18"},"main":"server.js","name":"mix-ai","scripts":{"start":"node server.js"},"version":"1.0.0"}
